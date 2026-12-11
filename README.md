@@ -32,6 +32,15 @@ The site follows their sketch: a long home page, four services with a page each,
 - An inquiry form and a separate job application with a CV upload
 - Redirects from old WordPress addresses to the matching new pages
 
+## Results
+
+| | Performance | Accessibility | Best practices | SEO |
+| :-- | :-: | :-: | :-: | :-: |
+| Mobile | 100 | 100 | 100 | 100 |
+| Desktop | 100 | 100 | 100 | 100 |
+
+Lighthouse, lab test of the live site, December 2026.
+
 ## Screenshots
 
 <table>

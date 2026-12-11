@@ -32,6 +32,15 @@ Sajt prati njihovu skicu: duga naslovna, četiri usluge sa svojom stranom, kako 
 - Obrazac za upit i posebna prijava za posao sa životopisom
 - Preusmerenja starih WordPress adresa na odgovarajuće nove strane
 
+## Merenja
+
+| | Performanse | Pristupačnost | Dobre prakse | SEO |
+| :-- | :-: | :-: | :-: | :-: |
+| Telefon | 100 | 100 | 100 | 100 |
+| Desktop | 100 | 100 | 100 | 100 |
+
+Lighthouse, laboratorijsko merenje živog sajta, decembar 2026.
+
 ## Snimci ekrana
 
 <table>
